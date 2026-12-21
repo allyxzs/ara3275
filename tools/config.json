@@ -1,0 +1,33 @@
+{
+ "n": 3275,
+ "name": "Candle & Soap Making Project Planner",
+ "function": "plans how much wax and oils a candle & soap making project needs, with waste allowance and cost",
+ "palette": "#fde68a",
+ "layout": "grid",
+ "port": 32750,
+ "defaults": [
+  12.0,
+  0.35,
+  4.0,
+  11.5
+ ],
+ "result": [
+  5.0,
+  57.5,
+  4.2,
+  6.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of wax and oils"
+ ],
+ "outputs": [
+  "kg to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"44\" y=\"48\" width=\"32\" height=\"56\" rx=\"5\" fill=\"#fde68a\"/><path d=\"M60 12 #fde68a70 26 70 36 60 44 #fde68a50 36 50 26 60 12Z\" fill=\"#fff3c4\"/></svg>"
+}
